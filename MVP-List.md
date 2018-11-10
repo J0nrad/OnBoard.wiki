@@ -40,5 +40,5 @@ OnBoard, a Letgo like clone, is a shared economy application that allows users t
 
 ### 8. Future functionality will include
   + Current surf, snow and weather conditions for users current location
-  + App will connect the users current skill level of each sport to better show products to rent or 
-    buy based on the current conditions of their current location
+  + App will connect the user's current skill level of each sport to better show products to rent 
+    or buy based on the current conditions in their location
