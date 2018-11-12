@@ -34,7 +34,7 @@
 + index on `location` 
 + index on `category` 
 
-## `rented_products` //future build out
+## `rented_products` **future build out**
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `product_id`         | integer   | not null, primary key          |
