@@ -1,4 +1,6 @@
-```
+#Sample State
+
+```js
 {
   entities: {
     products: {
