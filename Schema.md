@@ -103,4 +103,4 @@
 + `message_id` references `messages`
 + index on [:author_id, :message_id], unique: true` 
 
-// We don't need a separate index for `chirp_id` because the first index adds it for us.
+
