@@ -16,12 +16,12 @@ OnBoard, a Letgo like clone, is a shared economy application that allows users t
   + Logged in users can edit existing products
   + Products will have a location that allows a user to find products near their location
 
-### 4. Messages (11/18/2018, 2 days)
+### 4. Chats (11/18/2018, 2 days)
   + Logged in users can message other users about their products
   + Messages are stored in a messages tab on the main page
   + The messages will link to the specific user of the product they are interested in
 
-### 5 Watch List (11/19/2018, 2 days)
+### 5 Favorites List (11/19/2018, 2 days)
   + User will have a Watch List of all items they are interested
   + Watch List will update the user on price changes and new items they may be interested 
     in
