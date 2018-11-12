@@ -1,3 +1,4 @@
+```
 {
   entities: {
     products: {
@@ -93,3 +94,4 @@
   },
   session: { currentUserId: 25 }
 }
+```
