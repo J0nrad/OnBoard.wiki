@@ -46,5 +46,5 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `ReviewsForm`
 + `users/:userId/reviews`
   + `ReviewsForm`
-+ 'users/:userId/reviews/reviewerId
++ 'users/:userId/reviews/reviewerId`
   + `reviewsForm`
