@@ -20,35 +20,33 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `description`        | string    | not null                       |
-| `price               | integer   | not null                       |
+| `price`              | integer   | not null                       |
 | `seller_id`          | integer   | not null, indexed, foreign key |
 | `lat`                | float     | not null                       |
 | `lng`                | float     | not null                       |
 | `sold`               | boolean   | not null,                      |
-| `catagory`           | string    | not null, indexed              |
+| `category`           | string    | not null, indexed              |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `seller_id` references `users`
 + index on `seller_id`
 + index on `location` 
-+ index on `catagory` 
++ index on `category` 
 
-## `products_rental`
+## `rented_products` //future build out
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `product_id`         | integer   | not null, primary key          |
-| `title`              | string    | not null                       |
-| `description`        | string    | not null                       |
-| `price`              | integer   | not null                       |
-| `start_date`         | integer   | not null, indexed, foreign key |
-| `end_date`           | integer   | not null, indexed, foreign key |
-| `user_id`            | integer   | not null, indexed, foreign key |
-| `status`             | boolean   | not null,                      |
-| `catagory`           | string    | not null, indexed              |
+| `rented_price`       | integer   | not null                       |
+| `start_date`         | integer   | not null                       |
+| `end_date`           | integer   | not null                       |
+| `status`             | boolean   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
++ `product_id` references `products`
++ index on `seller_id`
 
 ## `messages`
 | column name       | data type | details                        |
@@ -62,7 +60,7 @@
 
 + `author_id` references `users`
 + `product_id` references `products`
-+ index on [:product_id, :catagory, :author_id] 
++ index on `[:product_id, :catagory, :author_id]`
 
 ## `favorites` aka likes
 | column name       | data type | details                        |
