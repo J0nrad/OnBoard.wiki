@@ -7,12 +7,12 @@
         title: "LibTech Snowboard 158cm"
         body: "Used 5 times last season",
         price: 260,
-        seller_id: 25,
+        sellerId: 25,
         lat: 40.7831,
         lng: -73.968565,
         sold: false,
         category: "Winter Sports"
-        image_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        imageUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
         favoredUsersIds: [25]
       },
       2: {
@@ -20,12 +20,12 @@
         title: "Lost Mayhem Quiver Killer"
         body: "A must have for any surfer in LA",
         price: 375,
-        seller_id: 15,
+        sellerId: 15,
         lat: 34.0522,
         lng: 118.2437,
         sold: false,
         category: "Surf"
-        image_url: https://unsplash.com/photos/oC32cy4x-ZA,
+        imageUrl: https://unsplash.com/photos/oC32cy4x-ZA,
         favoredUsersIds: [25]
       },
       3: {
@@ -33,7 +33,7 @@
         title: "OneWheel XR"
         body: "Like snowboarding on concrete",
         price: 1300,
-        seller_id: 25,
+        sellerId: 25,
         lat: 44.0522,
         lng: 101.2437,
         sold: false,
@@ -68,7 +68,7 @@
          authorId: 25,
          productId: 3,
          chatId: 2,
-         message_body: "The price is firm"
+         messageBody: "The price is firm"
        }
     },
     chats: {
