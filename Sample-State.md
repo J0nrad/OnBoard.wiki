@@ -73,13 +73,6 @@
          messageBody: "The price is firm"
        }
     },
-    chats: {
-       1: {
-         id: 1,
-         userId: 25,
-         messageId: 5
-       }
-    },
     reviews: {
        1: {
          id: 1,
